@@ -13,8 +13,5 @@ My first web development project using HTML, CSS and JavaScript.
 - CSS
 - JavaScript
 
-## Live Demo
-https://shraddhaasharma1507-ctrl.github.io/To--Do-list/
-
 ## Author
 Ankita Sharma
